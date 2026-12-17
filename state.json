@@ -7,23 +7,19 @@
     "Stadium"
   ],
   "cycle": {
-    "date_label": "Friday 11 Dec",
+    "date_label": "Friday 18 Dec",
     "rainy": true,
     "polls": {
-      "join": "6113641643821236780",
-      "area": "6113641643821236781",
-      "meet": "6113641643821236782"
+      "join": "6134231618254013724",
+      "area": "6134231618254013725",
+      "meet": "6134231618254013726"
     },
     "answers": {
-      "join": {
-        "264620708": "Event Cancelled",
-        "151319984": "Event Cancelled",
-        "849631085": "No"
-      },
+      "join": {},
       "area": {},
       "meet": {}
     },
-    "done": true
+    "done": false
   },
   "update_offset": 832081613
 }
