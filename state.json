@@ -15,11 +15,13 @@
       "meet": "6174774614879634635"
     },
     "answers": {
-      "join": {},
+      "join": {
+        "151319984": "Event Cancelled"
+      },
       "area": {},
       "meet": {}
     },
-    "done": false
+    "done": true
   },
-  "update_offset": 832081631
+  "update_offset": 832081632
 }
